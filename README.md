@@ -36,4 +36,10 @@
 
 內容源自使用者提供及核准的科展指南與40頁圖像簡報。相關來源保留於各頁教師備忘，包含 [NParks物種資料](https://www.nparks.gov.sg/florafaunaweb/flora/2/4/2404)、[ISEF規則參考](https://www.societyforscience.org/isef/international-rules/rules-for-all-projects/) 與[科教館文件下載](https://twsf.ntsec.gov.tw/Article.aspx?a=42&lang=1)。ISEF規則不直接替代臺灣賽事規範。
 
-此儲存庫只提供靜態檔案；推送不會自動啟用GitHub Pages。
+## 公開網站
+
+使用者已授權將GitHub儲存庫設為公開，並透過GitHub Pages發布靜態HTML簡報。
+
+網站網址：https://prayer168.github.io/from-curiosity-to-scientific-development/
+
+封面左側教師已依使用者要求改為男性黑熊老師，移除原女性人類教師與背景重複黑熊。
