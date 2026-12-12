@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="zh-Hant">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#fff3e5">
+  <meta name="description" content="從好奇心到科學發展：科展的精神、態度與研究方法。41頁研習簡報，包含教師備忘稿。">
+  <title>從好奇心到科學發展</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="slides.js" defer></script>
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <main id="player">
+    <div id="viewport">
+      <section class="stage" id="stage" aria-label="簡報畫面" aria-busy="true">
+        <img id="slide-image" src="assets/slide-00.webp" alt="" draggable="false" fetchpriority="high">
+        <div id="cover-copy" class="cover-copy" hidden>
+          <h1>從好奇心到科學發展</h1>
+          <p>科展的精神、態度與研究方法</p>
+        </div>
+        <div id="slide-text" class="sr-only"><h1 id="slide-title"></h1><p id="slide-subtitle"></p></div>
+        <div id="loading" class="stage-message" role="status">正在載入簡報…</div>
+        <div id="load-error" class="stage-message" hidden>
+          <p>這張簡報未能載入。</p><button id="retry" type="button">重新載入</button>
+        </div>
+      </section>
+    </div>
+    <footer id="toolbar" class="toolbar" aria-label="簡報控制">
+      <div class="page-controls">
+        <button id="prev" class="icon-button" type="button" aria-label="上一頁" title="上一頁（←）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 5-7 7 7 7"/></svg></button>
+        <label class="page-field"><span class="sr-only">前往頁數</span><input id="page-number" type="number" min="1" max="41" value="1" inputmode="numeric" aria-label="前往頁數"><span>/ <span id="total">41</span></span></label>
+        <button id="next" class="icon-button" type="button" aria-label="下一頁" title="下一頁（→）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 5 7 7-7 7"/></svg></button>
+      </div>
+      <p id="current-title" class="current-title"></p>
+      <nav class="tools" aria-label="播放工具">
+        <button id="overview" type="button" title="縮圖導覽（G）"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg><span>導覽</span></button>
+        <button id="notes" type="button" aria-expanded="false" aria-controls="notes-panel" title="教師備忘（N）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 3h14v18H5zM8 8h8M8 12h8M8 16h5"/></svg><span>備忘</span></button>
+        <button id="present" type="button" aria-pressed="false" title="隱藏控制列（P）；移動滑鼠可顯示"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3 4h18v13H3zM12 17v4M8 21h8"/></svg><span>投影</span></button>
+        <button id="fullscreen" type="button" aria-pressed="false" title="全螢幕（F）"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 3H3v5M16 3h5v5M21 16v5h-5M8 21H3v-5"/></svg><span>全螢幕</span></button>
+      </nav>
+    </footer>
+    <p id="announcement" class="sr-only" role="status" aria-live="polite"></p>
+  </main>
+  <aside id="notes-panel" class="notes-panel" aria-labelledby="notes-heading" hidden>
+    <div class="panel-header"><h2 id="notes-heading">教師備忘</h2><button id="close-notes" class="icon-button" aria-label="關閉教師備忘" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <div id="notes-content" class="notes-content"></div>
+    <details class="shortcuts"><summary>播放方式與教材說明</summary><p>左右方向鍵或空白鍵換頁；Home／End 跳至首頁／末頁；G 開啟導覽、N 開啟備忘、F 全螢幕、P 切換投影模式。觸控裝置可左右滑動換頁。</p><p>本教材包含新增封面與原有40頁。所有情境插圖均為AI教學示意，並非實驗照片或研究證據。模擬資料已另行標明。正式送件規格依當屆官方文件核對。</p><button id="print" type="button">列印全部41頁</button></details>
+  </aside>
+  <dialog id="overview-dialog" aria-labelledby="overview-heading">
+    <div class="panel-header"><h2 id="overview-heading">簡報導覽</h2><button id="close-overview" class="icon-button" aria-label="關閉簡報導覽" type="button"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 6 12 12M18 6 6 18"/></svg></button></div>
+    <label class="search-field"><span>搜尋主題</span><input id="search" type="search" placeholder="輸入標題或關鍵字" autocomplete="off"></label>
+    <p id="no-results" hidden>找不到符合的主題，請換個關鍵字。</p>
+    <div id="thumbnail-grid" class="thumbnail-grid"></div>
+  </dialog>
+  <div id="print-deck" aria-hidden="true"></div>
+  <noscript><p class="noscript">請啟用JavaScript以播放這份HTML簡報。</p></noscript>
+</body>
+</html>
